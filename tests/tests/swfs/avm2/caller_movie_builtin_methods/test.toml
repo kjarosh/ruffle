@@ -1,0 +1,55 @@
+num_ticks = 15
+
+[subtests.swf10]
+swf_path = "test.swf10.swf"
+output_path = "output.swf10.txt"
+
+[subtests.swf12]
+swf_path = "test.swf12.swf"
+output_path = "output.swf12.txt"
+
+[subtests.swf19]
+swf_path = "test.swf19.swf"
+output_path = "output.swf19.txt"
+
+[[compilers]]
+type = "Asc"
+target = "test.swf10.swf"
+class = "Test"
+scripts = ["Test.as", "Checks.as"]
+swf_version = 10
+
+[[compilers]]
+type = "Asc"
+target = "test.swf12.swf"
+class = "Test"
+scripts = ["Test.as", "Checks.as"]
+swf_version = 12
+
+[[compilers]]
+type = "Asc"
+target = "test.swf19.swf"
+class = "Test"
+scripts = ["Test.as", "Checks.as"]
+swf_version = 19
+
+[[compilers]]
+type = "Asc"
+target = "child10.swf"
+class = "Child"
+scripts = ["Child.as", "Checks.as"]
+swf_version = 10
+
+[[compilers]]
+type = "Asc"
+target = "child12.swf"
+class = "Child"
+scripts = ["Child.as", "Checks.as"]
+swf_version = 12
+
+[[compilers]]
+type = "Asc"
+target = "child19.swf"
+class = "Child"
+scripts = ["Child.as", "Checks.as"]
+swf_version = 19
