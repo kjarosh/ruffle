@@ -7,6 +7,8 @@ license.workspace = true
 repository.workspace = true
 rust-version.workspace = true
 version.workspace = true
+# The other binary is a mock Flash Player for tests.
+default-run = "tests"
 
 [lints]
 workspace = true
