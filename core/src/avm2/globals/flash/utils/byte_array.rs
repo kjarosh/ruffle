@@ -1,7 +1,7 @@
 use crate::avm2::Avm2StrRepresentable;
 use crate::avm2::Error;
 use crate::avm2::activation::Activation;
-use crate::avm2::bytearray::{CompressionAlgorithm, Endian, ObjectEncoding};
+use crate::avm2::bytearray::{ByteArrayError, CompressionAlgorithm, Endian, ObjectEncoding};
 use crate::avm2::error::{make_error_2008, make_error_2058};
 use crate::avm2::function::FunctionArgs;
 use crate::avm2::object::Object;
@@ -91,7 +91,7 @@ pub fn write_bytes<'gc>(
                 },
                 offset,
             )
-            .map_err(|e| e.to_avm(activation))?;
+            .map_err(|_| ByteArrayError::IndexOutOfBounds.to_avm(activation))?;
 
         if let Some(mut bytearray) = this.as_bytearray_mut() {
             bytearray
@@ -108,7 +108,7 @@ pub fn write_bytes<'gc>(
         };
         bytearray
             .write_bytes_within(offset, amnt)
-            .map_err(|e| e.to_avm(activation))?;
+            .map_err(|_| ByteArrayError::IndexOutOfBounds.to_avm(activation))?;
     }
 
     Ok(Value::Undefined)

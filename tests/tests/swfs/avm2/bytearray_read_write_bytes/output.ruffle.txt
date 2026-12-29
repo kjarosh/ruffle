@@ -21,16 +21,16 @@ writeBytes(other, 0, 8) on [01 02 03 04 05 06 07 08] position=0
   this: [01 02 03 04 05 06 07 08] position=8
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 0, 4294967294) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 0, 4294967295) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
@@ -52,32 +52,32 @@ writeBytes(other, 2, 6) on [01 02 03 04 05 06 07 08] position=0
   this: [03 04 05 06 07 08 07 08] position=6
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2, 7) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2, 8) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2, 4294967294) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2, 4294967295) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
@@ -96,40 +96,40 @@ writeBytes(other, 3, 5) on [01 02 03 04 05 06 07 08] position=0
   this: [04 05 06 07 08 06 07 08] position=5
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 3, 6) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 3, 7) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 3, 8) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 3, 4294967294) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 3, 4294967295) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
@@ -139,280 +139,280 @@ writeBytes(other, 8, 0) on [01 02 03 04 05 06 07 08] position=0
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 8, 1) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 8, 4) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 8, 5) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 8, 6) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 8, 7) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 8, 8) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 8, 4294967294) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 8, 4294967295) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 0) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 1) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 4) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 5) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 6) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 7) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 8) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 4294967294) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 4294967295) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 0) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 1) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 4) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 5) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 6) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 7) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 8) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 4294967294) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 2147483647, 4294967295) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 0) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 1) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 4) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 5) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 6) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 7) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 8) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 4294967294) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 4294967295, 4294967295) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
@@ -474,8 +474,8 @@ writeBytes(other, 2, 4) on [01 02 03 04 05 06 07 08] position=3
 writeBytes(same, 2, 4) on [01 02 03 04 05 06 07 08] position=3
   this: [01 02 03 03 04 05 06 08] position=7
 writeBytes(empty, 2, 4) on [01 02 03 04 05 06 07 08] position=3
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
@@ -487,8 +487,8 @@ writeBytes(other, 0, 1) on [01 02 03 04 05 06 07 08] position=3
 writeBytes(same, 0, 1) on [01 02 03 04 05 06 07 08] position=3
   this: [01 02 03 01 05 06 07 08] position=4
 writeBytes(empty, 0, 1) on [01 02 03 04 05 06 07 08] position=3
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
@@ -496,32 +496,32 @@ writeBytes(empty, 0, 1) on [01 02 03 04 05 06 07 08] position=3
   argument: [] position=0
 // writeBytes: position of an error
 writeBytes(other, 9, 0) on [01 02 03 04 05 06 07 08] position=0
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 0) on [01 02 03 04 05 06 07 08] position=3
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=3
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 0) on [01 02 03 04 05 06 07 08] position=8
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
   this: [01 02 03 04 05 06 07 08] position=8
   argument: [01 02 03 04 05 06 07 08] position=5
 writeBytes(other, 9, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
+  [class RangeError]
+  RangeError: Error #2006: The supplied index is out of bounds.
 	at flash.utils::ByteArray/writeBytes()
 	at Test$/run()
 	at Test()
