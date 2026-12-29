@@ -185,7 +185,9 @@ impl ByteArrayStorage {
 
         // We know this is safe as we've already checked it's u32::MAX or lower
         let new_len = offset + amnt;
-        if self.len() < new_len {
+        // Flash Player sets the length even when it stays the same, which
+        // moves a position past the end back to the end.
+        if self.len() <= new_len {
             self.set_length(new_len);
         }
 
