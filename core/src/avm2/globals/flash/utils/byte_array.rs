@@ -1,7 +1,9 @@
 use crate::avm2::Avm2StrRepresentable;
 use crate::avm2::Error;
 use crate::avm2::activation::Activation;
-use crate::avm2::bytearray::{ByteArrayError, CompressionAlgorithm, Endian, ObjectEncoding};
+use crate::avm2::bytearray::{
+    ByteArrayError, ByteArrayStorage, CompressionAlgorithm, Endian, ObjectEncoding,
+};
 use crate::avm2::error::{make_error_2008, make_error_2058};
 use crate::avm2::function::FunctionArgs;
 use crate::avm2::object::Object;
@@ -128,15 +130,9 @@ pub fn read_bytes<'gc>(
 
     if !Object::ptr_eq(this, bytearray) {
         if let Some(bytearray_read) = this.as_bytearray() {
-            // If length is 0, lets read the remaining bytes of ByteArray
-            let amnt = if length != 0 {
-                length
-            } else {
-                bytearray_read.bytes_available()
-            };
-            let pos = bytearray_read.position();
+            let (start, amnt) = range_to_read(&bytearray_read, length);
             let to_write = bytearray_read
-                .read_at(amnt, pos)
+                .read_at(amnt, start)
                 .map_err(|e| e.to_avm(activation))?;
 
             let mut ba_write = bytearray
@@ -148,23 +144,39 @@ pub fn read_bytes<'gc>(
                 .map_err(|e| e.to_avm(activation))?;
 
             // The position doesn't change when an error is thrown.
-            bytearray_read.set_position(pos + amnt);
+            if amnt != 0 {
+                bytearray_read.set_position(start + amnt);
+            }
         }
     } else if let Some(mut bytearray) = this.as_bytearray_mut() {
-        let amnt = if length != 0 {
-            length
-        } else {
-            bytearray.bytes_available()
-        };
-        let pos = bytearray.position();
+        let (start, amnt) = range_to_read(&bytearray, length);
         bytearray
-            .write_at_within(pos, amnt, offset)
+            .write_at_within(start, amnt, offset)
             .map_err(|e| e.to_avm(activation))?;
-        bytearray.set_position(pos + amnt);
+
+        if amnt != 0 {
+            bytearray.set_position(start + amnt);
+        }
     }
 
     Ok(Value::Undefined)
 }
+
+/// Returns the start and the length of the range that `readBytes` reads.
+///
+/// A length of 0 reads all the remaining bytes, which isn't an error when the
+/// position is past the end.
+fn range_to_read(bytearray: &ByteArrayStorage, length: usize) -> (usize, usize) {
+    if length != 0 {
+        (bytearray.position(), length)
+    } else {
+        (
+            bytearray.position().min(bytearray.len()),
+            bytearray.bytes_available(),
+        )
+    }
+}
+
 pub fn write_utf<'gc>(
     activation: &mut Activation<'_, 'gc>,
     this: Value<'gc>,

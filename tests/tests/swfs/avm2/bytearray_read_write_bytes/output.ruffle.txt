@@ -769,11 +769,6 @@ readBytes(other, 0, 4294967295) on [01 02 03 04 05 06 07 08] position=8
   this: [01 02 03 04 05 06 07 08] position=8
   argument: [01 02 03 04] position=1
 readBytes(other, 0, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
   argument: [01 02 03 04] position=1
 readBytes(other, 0, 1) on [01 02 03 04 05 06 07 08] position=10
@@ -890,166 +885,61 @@ readBytes(empty, 10, 0) on [01 02 03 04 05 06 07 08] position=3
   this: [01 02 03 04 05 06 07 08] position=8
   argument: [00 00 00 00 00 00 00 00 00 00 04 05 06 07 08] position=0
 readBytes(other, 0, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
   argument: [01 02 03 04] position=1
 readBytes(same, 0, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
 readBytes(empty, 0, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
   argument: [] position=0
 readBytes(other, 2, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
   argument: [01 02 03 04] position=1
 readBytes(same, 2, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
 readBytes(empty, 2, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [] position=0
+  argument: [00 00] position=0
 readBytes(other, 4, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
   argument: [01 02 03 04] position=1
 readBytes(same, 4, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
 readBytes(empty, 4, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [] position=0
+  argument: [00 00 00 00] position=0
 readBytes(other, 6, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [01 02 03 04] position=1
+  argument: [01 02 03 04 00 00] position=1
 readBytes(same, 6, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
 readBytes(empty, 6, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [] position=0
+  argument: [00 00 00 00 00 00] position=0
 readBytes(other, 8, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [01 02 03 04] position=1
+  argument: [01 02 03 04 00 00 00 00] position=1
 readBytes(same, 8, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
 readBytes(empty, 8, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [] position=0
+  argument: [00 00 00 00 00 00 00 00] position=0
 readBytes(other, 9, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [01 02 03 04] position=1
+  argument: [01 02 03 04 00 00 00 00 00] position=1
 readBytes(same, 9, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
-  this: [01 02 03 04 05 06 07 08] position=10
+  this: [01 02 03 04 05 06 07 08 00] position=9
 readBytes(empty, 9, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [] position=0
+  argument: [00 00 00 00 00 00 00 00 00] position=0
 readBytes(other, 10, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [01 02 03 04] position=1
+  argument: [01 02 03 04 00 00 00 00 00 00] position=1
 readBytes(same, 10, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
-  this: [01 02 03 04 05 06 07 08] position=10
+  this: [01 02 03 04 05 06 07 08 00 00] position=10
 readBytes(empty, 10, 0) on [01 02 03 04 05 06 07 08] position=10
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [01 02 03 04 05 06 07 08] position=10
-  argument: [] position=0
+  argument: [00 00 00 00 00 00 00 00 00 00] position=0
 readBytes(other, 0, 2) on [01 02 03 04 05 06 07 08] position=3
   this: [01 02 03 04 05 06 07 08] position=5
   argument: [04 05 03 04] position=1
@@ -1297,26 +1187,11 @@ readBytes(empty, 3, 1) on [] position=0
   this: [] position=0
   argument: [] position=0
 readBytes(other, 0, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
   argument: [01 02 03 04] position=1
 readBytes(same, 0, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
 readBytes(empty, 0, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
   argument: [] position=0
 readBytes(other, 0, 1) on [] position=2
@@ -1343,28 +1218,13 @@ readBytes(empty, 0, 1) on [] position=2
   this: [] position=2
   argument: [] position=0
 readBytes(other, 1, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
   argument: [01 02 03 04] position=1
 readBytes(same, 1, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
-  this: [] position=2
+  this: [00] position=1
 readBytes(empty, 1, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
-  argument: [] position=0
+  argument: [00] position=0
 readBytes(other, 1, 1) on [] position=2
   [class EOFError]
   Error: Error #2030: End of file was encountered.
@@ -1389,28 +1249,13 @@ readBytes(empty, 1, 1) on [] position=2
   this: [] position=2
   argument: [] position=0
 readBytes(other, 2, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
   argument: [01 02 03 04] position=1
 readBytes(same, 2, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
-  this: [] position=2
+  this: [00 00] position=2
 readBytes(empty, 2, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
-  argument: [] position=0
+  argument: [00 00] position=0
 readBytes(other, 2, 1) on [] position=2
   [class EOFError]
   Error: Error #2030: End of file was encountered.
@@ -1435,28 +1280,13 @@ readBytes(empty, 2, 1) on [] position=2
   this: [] position=2
   argument: [] position=0
 readBytes(other, 3, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
   argument: [01 02 03 04] position=1
 readBytes(same, 3, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
-  this: [] position=2
+  this: [00 00 00] position=2
 readBytes(empty, 3, 0) on [] position=2
-  [class EOFError]
-  Error: Error #2030: End of file was encountered.
-	at flash.utils::ByteArray/readBytes()
-	at Test$/run()
-	at Test()
   this: [] position=2
-  argument: [] position=0
+  argument: [00 00 00] position=0
 readBytes(other, 3, 1) on [] position=2
   [class EOFError]
   Error: Error #2030: End of file was encountered.
