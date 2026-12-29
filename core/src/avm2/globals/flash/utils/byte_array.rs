@@ -157,6 +157,7 @@ pub fn read_bytes<'gc>(
         bytearray
             .write_at_within(pos, amnt, offset)
             .map_err(|e| e.to_avm(activation))?;
+        bytearray.set_position(pos + amnt);
     }
 
     Ok(Value::Undefined)
