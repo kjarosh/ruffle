@@ -128,15 +128,15 @@ pub fn read_bytes<'gc>(
 
     if !Object::ptr_eq(this, bytearray) {
         if let Some(bytearray_read) = this.as_bytearray() {
+            // If length is 0, lets read the remaining bytes of ByteArray
+            let amnt = if length != 0 {
+                length
+            } else {
+                bytearray_read.bytes_available()
+            };
+            let pos = bytearray_read.position();
             let to_write = bytearray_read
-                .read_bytes(
-                    // If length is 0, lets read the remaining bytes of ByteArray
-                    if length != 0 {
-                        length
-                    } else {
-                        bytearray_read.bytes_available()
-                    },
-                )
+                .read_at(amnt, pos)
                 .map_err(|e| e.to_avm(activation))?;
 
             let mut ba_write = bytearray
@@ -146,6 +146,9 @@ pub fn read_bytes<'gc>(
             ba_write
                 .write_at(to_write, offset)
                 .map_err(|e| e.to_avm(activation))?;
+
+            // The position doesn't change when an error is thrown.
+            bytearray_read.set_position(pos + amnt);
         }
     } else if let Some(mut bytearray) = this.as_bytearray_mut() {
         let amnt = if length != 0 {

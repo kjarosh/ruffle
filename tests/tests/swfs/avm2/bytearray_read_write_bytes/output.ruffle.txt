@@ -1097,7 +1097,7 @@ readBytes(other, 4294967295, 0) on [01 02 03 04 05 06 07 08] position=0
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=8
+  this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 1) on [01 02 03 04 05 06 07 08] position=0
   [class RangeError]
@@ -1105,7 +1105,7 @@ readBytes(other, 4294967295, 1) on [01 02 03 04 05 06 07 08] position=0
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=1
+  this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 2) on [01 02 03 04 05 06 07 08] position=0
   [class RangeError]
@@ -1113,7 +1113,7 @@ readBytes(other, 4294967295, 2) on [01 02 03 04 05 06 07 08] position=0
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=2
+  this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 5) on [01 02 03 04 05 06 07 08] position=0
   [class RangeError]
@@ -1121,7 +1121,7 @@ readBytes(other, 4294967295, 5) on [01 02 03 04 05 06 07 08] position=0
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=5
+  this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 6) on [01 02 03 04 05 06 07 08] position=0
   [class RangeError]
@@ -1129,7 +1129,7 @@ readBytes(other, 4294967295, 6) on [01 02 03 04 05 06 07 08] position=0
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=6
+  this: [01 02 03 04 05 06 07 08] position=0
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 0) on [01 02 03 04 05 06 07 08] position=3
   [class RangeError]
@@ -1137,7 +1137,7 @@ readBytes(other, 4294967295, 0) on [01 02 03 04 05 06 07 08] position=3
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=8
+  this: [01 02 03 04 05 06 07 08] position=3
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 1) on [01 02 03 04 05 06 07 08] position=3
   [class RangeError]
@@ -1145,7 +1145,7 @@ readBytes(other, 4294967295, 1) on [01 02 03 04 05 06 07 08] position=3
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=4
+  this: [01 02 03 04 05 06 07 08] position=3
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 2) on [01 02 03 04 05 06 07 08] position=3
   [class RangeError]
@@ -1153,7 +1153,7 @@ readBytes(other, 4294967295, 2) on [01 02 03 04 05 06 07 08] position=3
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=5
+  this: [01 02 03 04 05 06 07 08] position=3
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 5) on [01 02 03 04 05 06 07 08] position=3
   [class RangeError]
@@ -1161,7 +1161,7 @@ readBytes(other, 4294967295, 5) on [01 02 03 04 05 06 07 08] position=3
 	at flash.utils::ByteArray/readBytes()
 	at Test$/run()
 	at Test()
-  this: [01 02 03 04 05 06 07 08] position=8
+  this: [01 02 03 04 05 06 07 08] position=3
   argument: [01 02 03 04] position=1
 readBytes(other, 4294967295, 6) on [01 02 03 04 05 06 07 08] position=3
   [class EOFError]
