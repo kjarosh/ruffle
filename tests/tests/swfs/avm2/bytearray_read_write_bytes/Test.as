@@ -57,7 +57,7 @@ package {
 
             trace("// readBytes: position x offset x argument");
             for each (p in [3, 10]) {
-                for each (o in [0, 2, 4, 6, 9, 10]) {
+                for each (o in [0, 2, 4, 6, 8, 9, 10]) {
                     for each (k in ["other", "same", "empty"]) {
                         run("readBytes", 8, p, o, 0, k);
                     }
